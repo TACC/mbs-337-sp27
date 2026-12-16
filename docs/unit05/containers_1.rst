@@ -526,7 +526,7 @@ If all else fails, display the help text:
 Additional Resources
 --------------------
 
-* Many of the materials in this module were adapted from `COE 332: Software Engineering & Design <https://coe-332-sp26.readthedocs.io/en/latest/unit05/containers_1.html>`_
+* Many of the materials in this module were adapted from `COE 332: Software Engineering & Design <https://coe-332-sp27.readthedocs.io/en/latest/unit05/containers_1.html>`_
 * `Docker Docs <https://docs.docker.com/>`_
 * `Best practices for writing Dockerfiles <https://docs.docker.com/develop/develop-images/dockerfile_best-practices/>`_
 * `Docker Hub <https://hub.docker.com/>`_

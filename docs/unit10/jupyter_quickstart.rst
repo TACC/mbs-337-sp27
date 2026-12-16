@@ -23,7 +23,7 @@ Configuration File
 
    (.venv) [mbs337-vm]$ cd
    (.venv) [mbs337-vm]$ mkdir .jupyter && cd .jupyter
-   (.venv) [mbs337-vm]$ wget https://raw.githubusercontent.com/tacc/mbs-337-sp26/main/docs/unit07/scripts/jupyter_config.py
+   (.venv) [mbs337-vm]$ wget https://raw.githubusercontent.com/tacc/mbs-337-sp27/main/docs/unit07/scripts/jupyter_config.py
    (.venv) [mbs337-vm]$ ls -l
    total 4
    -rw-rw-r-- 1 ubuntu ubuntu 241 Mar  1 17:01 jupyter_config.py

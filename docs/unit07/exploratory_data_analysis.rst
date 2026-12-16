@@ -101,7 +101,7 @@ and reproducible.
    >>> import pandas as pd
 
    >>> # URL pointing to the ZIP file containing the CSV dataset
-   >>> url = 'https://raw.githubusercontent.com/tacc/mbs-337-sp26/main/docs/unit07/sample-data/Austin_Animal_Center_Outcomes.zip'
+   >>> url = 'https://raw.githubusercontent.com/tacc/mbs-337-sp27/main/docs/unit07/sample-data/Austin_Animal_Center_Outcomes.zip'
 
    >>> # Send an HTTP GET request to fetch the content of the ZIP file
    >>> response = requests.get(url)
@@ -151,7 +151,7 @@ column is a **Series**, each row is indexed (blue box), and column headers serve
    **Alternative method:** You can also download the file manually using the link below, unzip it,
    and place ``Austin_Animal_Center_Outcomes.csv`` in your working directory.
 
-   * `Austin_Animal_Center_Outcomes.zip <https://raw.githubusercontent.com/tacc/mbs-337-sp26/main/docs/unit07/sample-data/Austin_Animal_Center_Outcomes.zip>`_
+   * `Austin_Animal_Center_Outcomes.zip <https://raw.githubusercontent.com/tacc/mbs-337-sp27/main/docs/unit07/sample-data/Austin_Animal_Center_Outcomes.zip>`_
 
    Once unzipped, make sure the CSV file is accessible from the notebook's current folder, then you
    can load it using:

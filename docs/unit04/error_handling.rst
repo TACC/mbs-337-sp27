@@ -281,7 +281,7 @@ See the resources below for tips on building more complicated try-except stateme
 Additional Resources
 --------------------
 * Materials adapted from `COE 332: Software Engineering & Design
-  <https://coe-332-sp26.readthedocs.io/en/latest/unit03/errorhandling.html>`_
+  <https://coe-332-sp27.readthedocs.io/en/latest/unit03/errorhandling.html>`_
 * `Python 3 Error Handling <https://docs.python.org/3/tutorial/errors.html>`_
 * `Python 3 Exception Class <https://docs.python.org/3/library/exceptions.html>`_
 

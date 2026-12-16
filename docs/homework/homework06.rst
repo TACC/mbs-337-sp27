@@ -19,14 +19,14 @@ Part 1A: Input files
 
 .. code-block:: console
 
-   wget https://github.com/TACC/mbs-337-sp26/raw/refs/heads/main/docs/unit03/sample-data/immune_proteins.fasta.gz
+   wget https://github.com/TACC/mbs-337-sp27/raw/refs/heads/main/docs/unit03/sample-data/immune_proteins.fasta.gz
    gunzip immune_proteins.fasta.gz
 
 * **FASTQ:** A FASTQ file named ``sample1_rawReads.fastq``.
 
 .. code-block:: console
 
-   wget https://github.com/TACC/mbs-337-sp26/raw/refs/heads/main/docs/unit03/sample-data/sample1_rawReads.fastq.gz
+   wget https://github.com/TACC/mbs-337-sp27/raw/refs/heads/main/docs/unit03/sample-data/sample1_rawReads.fastq.gz
    gunzip sample1_rawReads.fastq.gz
 
 * **mmCIF:** The hemoglobin structure **4HHB**. Download with:

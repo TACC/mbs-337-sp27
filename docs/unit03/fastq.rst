@@ -128,7 +128,7 @@ Open a VSCode RemoteSSH session (``Cmd+Shift+P`` -> ``RemoteSSH``) and create a 
 (``Cmd+Shift+P`` -> ``Terminal: Create New Terminal``).
 
 We'll create an example FASTQ file within our ``working-with-bio-data`` directory. 
-Copy and paste the contents of `this file <https://raw.githubusercontent.com/TACC/mbs-337-sp26/refs/heads/main/docs/unit03/sample-data/raw_reads.fastq>`_ into a new file called ``raw_reads.fastq``
+Copy and paste the contents of `this file <https://raw.githubusercontent.com/TACC/mbs-337-sp27/refs/heads/main/docs/unit03/sample-data/raw_reads.fastq>`_ into a new file called ``raw_reads.fastq``
 
 Helpful Linux Commands
 ~~~~~~~~~~~~~~~~~~~~~~
@@ -286,7 +286,7 @@ EXERCISE
 Let's say this FASTQ file contains some RNA-Seq data we just got back from the sequencer.
 The first thing we need to do is check the quality of our data, and record it in a human-readable 
 format like JSON. We'll read in the FASTQ, define two **Pydantic models**
-(see `Unit 2 <https://mbs-337-sp26.readthedocs.io/en/latest/unit02/json.html#modeling-data-with-pydantic-a-first-look>`_):
+(see `Unit 2 <https://mbs-337-sp27.readthedocs.io/en/latest/unit02/json.html#modeling-data-with-pydantic-a-first-look>`_):
 one for each read summary (sequence identifier, sequence, total bases, average Phred quality), and one
 top-level model whose **reads** field holds a list of those summaries. 
 

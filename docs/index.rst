@@ -59,5 +59,5 @@ Additional Resources:
 ---------------------
 
 * Slack: https://tacc-learn.slack.com/
-* Class Docs: https://mbs-337-sp26.readthedocs.io/
+* Class Docs: https://mbs-337-sp27.readthedocs.io/
 * Canvas: https://utexas.instructure.com/

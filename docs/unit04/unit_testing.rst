@@ -403,7 +403,7 @@ test fixtures (reusable test data) that can be shared across multiple test files
 Additional Resources
 --------------------
 * Materials adapted from `COE 332: Software Engineering & Design
-  <https://coe-332-sp26.readthedocs.io/en/latest/unit03/unittest.html>`_
+  <https://coe-332-sp27.readthedocs.io/en/latest/unit03/unittest.html>`_
 * `Pytest Documentation <https://docs.pytest.org/>`_
 * `Exceptions in Python <https://docs.python.org/3/library/exceptions.html>`_
 * `Capsys Examples <https://docs.pytest.org/en/7.1.x/how-to/capture-stdout-stderr.html>`_

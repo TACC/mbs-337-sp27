@@ -567,7 +567,7 @@ If needed, you can download the JSON file with the following command:
 
 .. code-block:: console
 
-  $ wget https://raw.githubusercontent.com/TACC/mbs-337-sp26/refs/heads/main/docs/unit06/scripts/4HHB_summary.json
+  $ wget https://raw.githubusercontent.com/TACC/mbs-337-sp27/refs/heads/main/docs/unit06/scripts/4HHB_summary.json
 
 
 .. code-block:: json

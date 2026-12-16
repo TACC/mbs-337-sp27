@@ -117,7 +117,7 @@ format:
 .. note::
 
    Check out the list of uniprot proteins we worked with in the JSON and CSV sections, but
-   now in XML format `here <https://raw.githubusercontent.com/kbeavers/mbs-337-sp26/refs/heads/main/docs/unit02/sample-data/uniprot_proteins_simple.xml>`_.
+   now in XML format `here <https://raw.githubusercontent.com/kbeavers/mbs-337-sp27/refs/heads/main/docs/unit02/sample-data/uniprot_proteins_simple.xml>`_.
 
 
 Read XML from File
@@ -236,7 +236,7 @@ Output:
 
 Additional Resources
 --------------------
-* Many of the materials in this module were adapted from `COE 332: Software Engineering & Design <https://coe-332-sp26.readthedocs.io/en/latest/unit02/xml.html>`_
+* Many of the materials in this module were adapted from `COE 332: Software Engineering & Design <https://coe-332-sp27.readthedocs.io/en/latest/unit02/xml.html>`_
 * `The xmltodict Library <https://github.com/martinblech/xmltodict>`_
 * `XML Linter <https://xmllint.com/>`_
 * Many biological databases provide XML formats — check out NCBI's XML formats for gene and protein data

@@ -3,7 +3,7 @@ Class Introduction
 
 | **Welcome to:**
 |
-| MBS 337: Research Computing in Biology — Spring 2026
+| MBS 337: Research Computing in Biology — Spring 2027
 | Department of Molecular Biosciences
 | The University of Texas at Austin
 
@@ -23,8 +23,8 @@ Class Introduction
 **Important Links**:
 
 - Canvas: https://utexas.instructure.com/
-- Docs (no textbook): https://mbs-337-sp26.readthedocs.io/
-- Slack: https://tacc-learn.slack.com/ (channel #mbs337-sp26)
+- Docs (no textbook): https://mbs-337-sp27.readthedocs.io/
+- Slack: https://tacc-learn.slack.com/ (channel #mbs337-sp27)
 
 **Catalog Description:**
 
@@ -261,5 +261,5 @@ Our main goal for this class is your success. Please contact us if you need help
 **Important Links**:
 
 - Canvas: https://utexas.instructure.com/
-- Docs (no textbook): https://mbs-337-sp26.readthedocs.io/
-- Slack: https://tacc-learn.slack.com/ (channel #mbs337-sp26)
+- Docs (no textbook): https://mbs-337-sp27.readthedocs.io/
+- Slack: https://tacc-learn.slack.com/ (channel #mbs337-sp27)

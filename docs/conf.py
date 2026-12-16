@@ -8,7 +8,7 @@ import sphinx_rtd_theme
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#project-information
 
 project = 'MBS 337: Research Computing in Biology'
-copyright = '2025, Texas Advanced Computing Center'
+copyright = '2027, Texas Advanced Computing Center'
 author = 'Texas Advanced Computing Center'
 
 # -- General configuration ---------------------------------------------------

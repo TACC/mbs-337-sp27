@@ -17,7 +17,7 @@ Here are the requirements for the Git repository:
 * Must contain a directory called ``homework02``
 * Must contain four different Python scripts, each solving one
   Exercise at the end of the
-  `Python Refresher guide <https://mbs-337-sp26.readthedocs.io/en/latest/unit01/python_refresher.html#exercises>`_
+  `Python Refresher guide <https://mbs-337-sp27.readthedocs.io/en/latest/unit01/python_refresher.html#exercises>`_
 * The directory ``homework02`` must also contain a ``README.md`` file with a
   description of the Python scripts (contents may vary between students)
 * **Must contain a minimum of four commits - use git log to see commits**
@@ -62,5 +62,5 @@ README must also contain a section that summarizes where AI was used in the assi
 Additional Resources
 --------------------
 
-* `Python Refresher guide <https://mbs-337-sp26.readthedocs.io/en/latest/unit01/python_refresher.html>`__
+* `Python Refresher guide <https://mbs-337-sp27.readthedocs.io/en/latest/unit01/python_refresher.html>`__
 * Please find us in the class Slack channel if you have any questions!

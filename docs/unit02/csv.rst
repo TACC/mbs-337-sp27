@@ -106,7 +106,7 @@ comma-delimited.
 .. note::
 
    Check out the list of uniprot proteins we worked with in the JSON section, but
-   now in CSV format `here <https://raw.githubusercontent.com/kbeavers/mbs-337-sp26/refs/heads/main/docs/unit02/sample-data/uniprot_proteins_simple.csv>`_.
+   now in CSV format `here <https://raw.githubusercontent.com/kbeavers/mbs-337-sp27/refs/heads/main/docs/unit02/sample-data/uniprot_proteins_simple.csv>`_.
 
 
 Read CSV from File
@@ -246,7 +246,7 @@ This code:
 
 Additional Resources
 --------------------
-* Many of the materials in this module were adapted from `COE 332: Software Engineering & Design <https://coe-332-sp26.readthedocs.io/en/latest/unit02/json.html>`_
+* Many of the materials in this module were adapted from `COE 332: Software Engineering & Design <https://coe-332-sp27.readthedocs.io/en/latest/unit02/json.html>`_
 * `CSV Basics <https://en.wikipedia.org/wiki/Comma-separated_values>`_
 * `CSV Module in the Python Standard Library <https://docs.python.org/3/library/csv.html>`_
 * Many biological databases export data in CSV format — check out NCBI, UniProt, or GBIF for examples

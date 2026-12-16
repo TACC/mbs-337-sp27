@@ -293,7 +293,7 @@ download the dataset:
 
 .. code-block:: console
 
-    (.venv) [mbs337-vm]$ wget https://raw.githubusercontent.com/tacc/mbs-337-sp26/main/docs/unit07/sample-data/Austin_Animal_Center_Outcomes.zip
+    (.venv) [mbs337-vm]$ wget https://raw.githubusercontent.com/tacc/mbs-337-sp27/main/docs/unit07/sample-data/Austin_Animal_Center_Outcomes.zip
     (.venv) [mbs337-vm]$ unzip Austin_Animal_Center_Outcomes.zip
     Archive:  Austin_Animal_Center_Outcomes.zip
       inflating: Austin_Animal_Center_Outcomes.csv

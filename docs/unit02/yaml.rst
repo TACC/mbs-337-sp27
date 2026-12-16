@@ -115,7 +115,7 @@ interpreted as an integer, but ``"337"`` will be interpreted as a string).
 .. note::
 
    Check out the list of uniprot proteins we worked with in the JSON section, but
-   now in CSV format `here <https://raw.githubusercontent.com/kbeavers/mbs-337-sp26/refs/heads/main/docs/unit02/sample-data/uniprot_proteins_simple.yaml>`_.
+   now in CSV format `here <https://raw.githubusercontent.com/kbeavers/mbs-337-sp27/refs/heads/main/docs/unit02/sample-data/uniprot_proteins_simple.yaml>`_.
 
 There is a lot more to YAML, most of which we will not use in this course. Just
 know that YAML files can contain:
@@ -148,7 +148,7 @@ Read YAML from File
 
 
 Given the protein data in YAML format, which you can download from
-`this link <https://raw.githubusercontent.com/kbeavers/mbs-337-sp26/refs/heads/main/docs/unit02/sample-data/uniprot_proteins_simple.yaml>`_,
+`this link <https://raw.githubusercontent.com/kbeavers/mbs-337-sp27/refs/heads/main/docs/unit02/sample-data/uniprot_proteins_simple.yaml>`_,
 load it into a Python3 dictionary object using the following:
 
 .. code-block:: python3
@@ -215,7 +215,7 @@ Inspect the output file. Do you notice anything interesting?
 
 Additional Resources
 --------------------
-* Many of the materials in this module were adapted from `COE 332: Software Engineering & Design <https://coe-332-sp26.readthedocs.io/en/latest/unit02/yaml.html>`_
+* Many of the materials in this module were adapted from `COE 332: Software Engineering & Design <https://coe-332-sp27.readthedocs.io/en/latest/unit02/yaml.html>`_
 * `YAML Spec <https://yaml.org/spec/1.2/spec.html>`_
 * `YAML Validator <http://www.yamllint.com/>`_
 * `JSON / YAML Converter <https://www.json2yaml.com/>`_

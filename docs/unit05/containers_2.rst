@@ -55,9 +55,9 @@ we can just make an empty one with no contents for now.
    [mbs337-vm]$ pwd
    /home/ubuntu/mbs-337/docker-exercise
    [mbs337-vm]$ touch Dockerfile
-   [mbs337-vm]$ wget https://raw.githubusercontent.com/tacc/mbs-337-sp26/main/docs/unit03/sample-data/raw_reads.fastq
-   [mbs337-vm]$ wget https://raw.githubusercontent.com/tacc/mbs-337-sp26/main/docs/unit05/scripts/fastq_summary.py
-   [mbs337-vm]$ wget https://raw.githubusercontent.com/tacc/mbs-337-sp26/main/docs/unit05/scripts/models.py
+   [mbs337-vm]$ wget https://raw.githubusercontent.com/tacc/mbs-337-sp27/main/docs/unit03/sample-data/raw_reads.fastq
+   [mbs337-vm]$ wget https://raw.githubusercontent.com/tacc/mbs-337-sp27/main/docs/unit05/scripts/fastq_summary.py
+   [mbs337-vm]$ wget https://raw.githubusercontent.com/tacc/mbs-337-sp27/main/docs/unit05/scripts/models.py
    [mbs337-vm]$ ls
    Dockerfile  fastq_summary.py  models.py  raw_reads.fastq
 
@@ -537,6 +537,6 @@ For example, see: `Publishing Docker Images <https://docs.github.com/en/actions/
 Additional Resources
 --------------------
 
-* Many of the materials in this module were adapted from `COE 332: Software Engineering & Design <https://coe-332-sp26.readthedocs.io/en/latest/unit05/containers_2.html>`_
+* Many of the materials in this module were adapted from `COE 332: Software Engineering & Design <https://coe-332-sp27.readthedocs.io/en/latest/unit05/containers_2.html>`_
 * `Docker for Beginners <https://training.play-with-docker.com/beginner-linux/>`_
 * `Play with Docker <https://labs.play-with-docker.com/>`_

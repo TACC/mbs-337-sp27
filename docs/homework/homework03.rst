@@ -14,7 +14,7 @@ You will also convert this JSON to CSV, XML, and YAML formats.
 This assignment will help you practice working with 
 different data formats commonly used in bioinformatics.
 
-**Input File:** `This JSON file <https://raw.githubusercontent.com/kbeavers/mbs-337-sp26/refs/heads/main/docs/unit02/sample-data/uniprot_protein_list.json>`_
+**Input File:** `This JSON file <https://raw.githubusercontent.com/kbeavers/mbs-337-sp27/refs/heads/main/docs/unit02/sample-data/uniprot_protein_list.json>`_
 will be your input for each exercise below. 
 
 Exercise 1: Reading and Analyzing JSON Data

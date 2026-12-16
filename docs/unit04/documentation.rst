@@ -334,7 +334,7 @@ or organization schemes that are unique to your project.
 Additional Resources
 --------------------
 
-* Many of the materials in this module were adapted from `COE 332: Software Engineering & Design <https://coe-332-sp26.readthedocs.io/en/latest/unit03/documentation.html>`_
+* Many of the materials in this module were adapted from `COE 332: Software Engineering & Design <https://coe-332-sp27.readthedocs.io/en/latest/unit03/documentation.html>`_
 * `Google Style Guide for docstrings <https://google.github.io/styleguide/pyguide.html#38-comments-and-docstrings>`_
 * `Type hints spec <https://www.python.org/dev/peps/pep-0484/>`_
 * `Mypy project <http://mypy-lang.org/index.html>`_

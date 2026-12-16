@@ -548,4 +548,4 @@ to freely move those components around and still have a fully functioning system
 Additional Resources
 --------------------
 
-* Many of the materials in this module were adapted from `COE 332: Software Engineering & Design <https://coe-332-sp26.readthedocs.io/en/latest/unit06/intro_to_apis.html>`_
+* Many of the materials in this module were adapted from `COE 332: Software Engineering & Design <https://coe-332-sp27.readthedocs.io/en/latest/unit06/intro_to_apis.html>`_

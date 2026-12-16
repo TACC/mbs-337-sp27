@@ -439,5 +439,5 @@ Additional resources
 --------------------
 
 * Materials adapted from `COE 332: Software Engineering & Design
-  <https://coe-332-sp26.readthedocs.io/en/latest/unit03/documentation.html>`_
+  <https://coe-332-sp27.readthedocs.io/en/latest/unit03/documentation.html>`_
 * `Python Logging How-To <https://docs.python.org/3/howto/logging.html>`_
